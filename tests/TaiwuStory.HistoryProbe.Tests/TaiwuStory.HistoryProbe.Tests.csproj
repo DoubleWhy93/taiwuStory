@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>TaiwuStory.HistoryProbe.Tests</RootNamespace>
+    <AssemblyName>TaiwuStory.HistoryProbe.Tests</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <LangVersion>7.3</LangVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="..\..\src\TaiwuStory.HistoryProbe\HistoryTextCleaner.cs"><Link>HistoryTextCleaner.cs</Link></Compile>
+    <Compile Include="..\..\src\TaiwuStory.HistoryProbe\StoryPersistence.cs"><Link>StoryPersistence.cs</Link></Compile>
+    <Compile Include="..\..\src\TaiwuStory.HistoryProbe\StoryGenerationGate.cs"><Link>StoryGenerationGate.cs</Link></Compile>
+    <Compile Include="..\..\src\TaiwuStory.HistoryProbe\OpenRouterRequestBuilder.cs"><Link>OpenRouterRequestBuilder.cs</Link></Compile>
+    <Compile Include="..\..\src\TaiwuStory.HistoryProbe\ModSettingsStore.cs"><Link>ModSettingsStore.cs</Link></Compile>
+    <Compile Include="..\..\src\TaiwuStory.HistoryProbe\OptionalValueMapper.cs"><Link>OptionalValueMapper.cs</Link></Compile>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

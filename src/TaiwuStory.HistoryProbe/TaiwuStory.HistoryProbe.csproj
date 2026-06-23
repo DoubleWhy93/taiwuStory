@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Library</OutputType>
+    <RootNamespace>TaiwuStory.HistoryProbe</RootNamespace>
+    <AssemblyName>TaiwuStory.HistoryProbe</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <LangVersion>7.3</LangVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <TaiwuGameDir Condition=" '$(TaiwuGameDir)' == '' ">C:\Program Files (x86)\Steam\steamapps\common\The Scroll Of Taiwu</TaiwuGameDir>
+    <TaiwuManagedDir>$(TaiwuGameDir)\The Scroll of Taiwu_Data\Managed</TaiwuManagedDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Net.Http"><HintPath>$(TaiwuManagedDir)\System.Net.Http.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Newtonsoft.Json"><HintPath>$(TaiwuManagedDir)\Newtonsoft.Json.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(TaiwuManagedDir)\0Harmony.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(TaiwuManagedDir)\Assembly-CSharp.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="GameData.Shared"><HintPath>$(TaiwuManagedDir)\GameData.Shared.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="GameData.Utilities"><HintPath>$(TaiwuManagedDir)\GameData.Utilities.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="GameData.Utilities.Structure"><HintPath>$(TaiwuManagedDir)\GameData.Utilities.Structure.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="TaiwuModdingLib"><HintPath>$(TaiwuManagedDir)\TaiwuModdingLib.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(TaiwuManagedDir)\UnityEngine.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(TaiwuManagedDir)\UnityEngine.CoreModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.IMGUIModule"><HintPath>$(TaiwuManagedDir)\UnityEngine.IMGUIModule.dll</HintPath><Private>False</Private></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="HistoryProbePlugin.cs" />
+    <Compile Include="HistoryPagePatches.cs" />
+    <Compile Include="HistoryProbePanel.cs" />
+    <Compile Include="CharacterContext.cs" />
+    <Compile Include="HistoryTextCleaner.cs" />
+    <Compile Include="StoryPersistence.cs" />
+    <Compile Include="StoryGenerationGate.cs" />
+    <Compile Include="OpenRouterRequestBuilder.cs" />
+    <Compile Include="ModSettingsStore.cs" />
+    <Compile Include="TaiwuCharacterContextLoader.cs" />
+    <Compile Include="StoryPromptBuilder.cs" />
+    <Compile Include="OpenRouterClient.cs" />
+    <Compile Include="StoryGenerationManager.cs" />
+    <Compile Include="OptionalValueMapper.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

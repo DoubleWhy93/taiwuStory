@@ -1,0 +1,38 @@
+﻿{
+    "generatedAtUtc":  "2026-06-22T23:59:33.2326788Z",
+    "gameDirectory":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Scroll Of Taiwu",
+    "decompiler":  {
+                       "path":  "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\VBCSharp\\LanguageServices\\ICSharpCode.Decompiler.dll",
+                       "version":  "8.1.1.7464"
+                   },
+    "assemblies":  [
+                       {
+                           "name":  "GameData.ActionPlanning",
+                           "path":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Scroll Of Taiwu\\Backend\\GameData.ActionPlanning.dll",
+                           "sha256":  "4f67644e9ca9a31a99121072c0baaaf746f2bdb022ce9cabd4e05fa6cbb13a89",
+                           "bytes":  30720,
+                           "version":  "1.0.0.0"
+                       },
+                       {
+                           "name":  "GameData.ActionPlanning.ActionImpl",
+                           "path":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Scroll Of Taiwu\\Backend\\GameData.ActionPlanning.ActionImpl.dll",
+                           "sha256":  "3c9fca95a7f60bf8f2874170b5e6dce1cf67553f3c558d6935a1a36a2bef1789",
+                           "bytes":  208384,
+                           "version":  "1.0.0.0"
+                       },
+                       {
+                           "name":  "GameData.Shared",
+                           "path":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Scroll Of Taiwu\\Backend\\GameData.Shared.dll",
+                           "sha256":  "1a1c4c4567bbef3016d1fd6080bbda2b916ffb3c638e0c9758d21d47e73fe60b",
+                           "bytes":  22599680,
+                           "version":  "1.0.0.0"
+                       },
+                       {
+                           "name":  "GameData",
+                           "path":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Scroll Of Taiwu\\Backend\\GameData.dll",
+                           "sha256":  "888010008d36c03e5c056e91ababa4b0bfdc14b29cdb4b08f2d372c99d458108",
+                           "bytes":  8815104,
+                           "version":  "1.0.0.0"
+                       }
+                   ]
+}

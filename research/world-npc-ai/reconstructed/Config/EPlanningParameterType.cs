@@ -1,0 +1,26 @@
+public enum EPlanningParameterType
+{
+	Integer,
+	MainAttributeType,
+	InjuryType,
+	PoisonType,
+	WugType,
+	ResourceType,
+	ItemType,
+	CombatSkillType,
+	LifeSkillType,
+	RelationType,
+	ItemSubType,
+	ItemTemplate,
+	Item,
+	Character,
+	Organization,
+	MapBlock,
+	Adventure,
+	CombatSkill,
+	LifeSkill,
+	NeiliType,
+	PersonalityType,
+	Grave,
+	Count
+}

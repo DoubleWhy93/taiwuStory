@@ -1,0 +1,19 @@
+public enum EPlanningGoalType
+{
+	OrganizationBigNeed,
+	AdventureBigNeed,
+	BuildingBigNeed,
+	ProfessionBigNeed,
+	SecretInformationNeed,
+	NormalNeed,
+	ProfessionNeed,
+	AchievementBigNeed,
+	StanceBigNeed,
+	RelationshipBigNeed,
+	SpecialBigNeed,
+	StabilityNeed,
+	BelongingNeed,
+	RespectNeed,
+	MoralityNeed,
+	Count
+}

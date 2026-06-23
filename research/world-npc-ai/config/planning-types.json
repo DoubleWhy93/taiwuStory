@@ -1,0 +1,1186 @@
+﻿{
+    "types":  [
+                  {
+                      "type":  "Config.PlanningAction",
+                      "isEnum":  false,
+                      "fields":  [
+                                     {
+                                         "name":  "Instance",
+                                         "type":  "Config.PlanningAction",
+                                         "static":  true,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "RequiredFields",
+                                         "type":  "System.Collections.Generic.HashSet`1\u003cSystem.String\u003e",
+                                         "static":  false,
+                                         "constant":  null
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "Config.PlanningGoalItem",
+                      "isEnum":  false,
+                      "fields":  [
+                                     {
+                                         "name":  "TemplateId",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "Name",
+                                         "type":  "System.String",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "HideInUI",
+                                         "type":  "System.Boolean",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "Duration",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "BasePriority",
+                                         "type":  "System.Int16",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "MoralityPriority",
+                                         "type":  "System.Int16[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "IsPrioritizedGoal",
+                                         "type":  "System.Boolean",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "MaxPlanningDepth",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "ConflictActions",
+                                         "type":  "System.Int32[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "AddConditions",
+                                         "type":  "GameData.ActionPlanning.State.StateConditionAndValue`1\u003cGameData.ActionPlanning.MonthlyAI.StateKey\u003e[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "Preconditions",
+                                         "type":  "GameData.ActionPlanning.State.StateConditionAndValue`1\u003cGameData.ActionPlanning.MonthlyAI.StateKey\u003e[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "TargetCharacterConditionsA",
+                                         "type":  "GameData.ActionPlanning.State.StateConditionAndValue`1\u003cGameData.ActionPlanning.MonthlyAI.StateKey\u003e[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "TargetCharacterConditionsB",
+                                         "type":  "GameData.ActionPlanning.State.StateConditionAndValue`1\u003cGameData.ActionPlanning.MonthlyAI.StateKey\u003e[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "TargetCharacterConditionsC",
+                                         "type":  "GameData.ActionPlanning.State.StateConditionAndValue`1\u003cGameData.ActionPlanning.MonthlyAI.StateKey\u003e[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "Parameters",
+                                         "type":  "System.SByte[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "Validators",
+                                         "type":  "EPlanningGoalValidator[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "Overwrite",
+                                         "type":  "System.Boolean",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "CreateGoalImpl",
+                                         "type":  "System.String",
+                                         "static":  false,
+                                         "constant":  null
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "EPlanningStateValueType",
+                      "isEnum":  true,
+                      "fields":  [
+                                     {
+                                         "name":  "Int",
+                                         "type":  "EPlanningStateValueType",
+                                         "static":  true,
+                                         "constant":  0
+                                     },
+                                     {
+                                         "name":  "Bool",
+                                         "type":  "EPlanningStateValueType",
+                                         "static":  true,
+                                         "constant":  1
+                                     },
+                                     {
+                                         "name":  "Count",
+                                         "type":  "EPlanningStateValueType",
+                                         "static":  true,
+                                         "constant":  2
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "Config.PlanningActionItem",
+                      "isEnum":  false,
+                      "fields":  [
+                                     {
+                                         "name":  "TemplateId",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "ImplementationPath",
+                                         "type":  "System.String",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "Parameters",
+                                         "type":  "System.SByte[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "BehaviorTypeWeights",
+                                         "type":  "System.Int32[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "PersonalityWeights",
+                                         "type":  "System.Int32[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "PersonalityType",
+                                         "type":  "System.SByte",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "ProfessionRequirement",
+                                         "type":  "System.Int32[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "RequiredOrgMembers",
+                                         "type":  "System.Int16[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "IsAdultOnly",
+                                         "type":  "System.Boolean",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "IsNonTaiwuTeammate",
+                                         "type":  "System.Boolean",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "IsNonMonk",
+                                         "type":  "System.Boolean",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "LoafChance",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "AllowMove",
+                                         "type":  "System.Boolean",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "SelfRestrictions",
+                                         "type":  "GameData.ActionPlanning.State.StateConditionAndValue`1\u003cGameData.ActionPlanning.MonthlyAI.StateKey\u003e[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "ActionPointCost",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "Preconditions",
+                                         "type":  "GameData.ActionPlanning.State.StateConditionAndValue`1\u003cGameData.ActionPlanning.MonthlyAI.StateKey\u003e[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "Effects",
+                                         "type":  "GameData.ActionPlanning.State.StateEffect`1\u003cGameData.ActionPlanning.MonthlyAI.StateKey\u003e[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "DeEffects",
+                                         "type":  "GameData.ActionPlanning.State.StateEffect`1\u003cGameData.ActionPlanning.MonthlyAI.StateKey\u003e[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "CharacterSelectCountType",
+                                         "type":  "EPlanningActionCharacterSelectCountType",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "CharacterSelectCountRange",
+                                         "type":  "System.Int32[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "CharacterSelector",
+                                         "type":  "EPlanningActionCharacterSelector",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "SelectTaiwuChance",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "CharacterSelectRange",
+                                         "type":  "EPlanningActionCharacterSelectRange",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "SelectRangeValue",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "TargetCharacterConditions",
+                                         "type":  "GameData.ActionPlanning.State.StateConditionAndValue`1\u003cGameData.ActionPlanning.MonthlyAI.StateKey\u003e[]",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "RefuseAppointment",
+                                         "type":  "System.String",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "MonthlyNotification",
+                                         "type":  "System.Int16",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "ExecuteSelfLifeRecord",
+                                         "type":  "System.Int16",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "ExecuteTargetLifeRecord",
+                                         "type":  "System.Int16",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "ExpChange",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "HappinessChange",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "FavorabilityChange",
+                                         "type":  "System.Int16",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "AuthorityChange",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "RandomItemRewards",
+                                         "type":  "System.Collections.Generic.List`1\u003cConfig.ConfigCells.Character.PresetInventoryItem\u003e",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "SelfMatcher",
+                                         "type":  "System.Int16",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "TargetMatcher",
+                                         "type":  "System.Int16",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "Cooldown",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "CombatType",
+                                         "type":  "System.SByte",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "KillBaseChance",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "KidnapBaseChance",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "ReleaseBaseChance",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "Config.PlanningGoal",
+                      "isEnum":  false,
+                      "fields":  [
+                                     {
+                                         "name":  "Instance",
+                                         "type":  "Config.PlanningGoal",
+                                         "static":  true,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "RequiredFields",
+                                         "type":  "System.Collections.Generic.HashSet`1\u003cSystem.String\u003e",
+                                         "static":  false,
+                                         "constant":  null
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "Config.PlanningStateItem",
+                      "isEnum":  false,
+                      "fields":  [
+                                     {
+                                         "name":  "TemplateId",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "ValueType",
+                                         "type":  "EPlanningStateValueType",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "ParentState",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "SensorType",
+                                         "type":  "EPlanningStateSensorType",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "InputParamType",
+                                         "type":  "System.SByte",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "OutputParamType",
+                                         "type":  "System.SByte",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "OutputParamValue",
+                                         "type":  "System.Int32",
+                                         "static":  false,
+                                         "constant":  null
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "Config.PlanningState",
+                      "isEnum":  false,
+                      "fields":  [
+                                     {
+                                         "name":  "Instance",
+                                         "type":  "Config.PlanningState",
+                                         "static":  true,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "RequiredFields",
+                                         "type":  "System.Collections.Generic.HashSet`1\u003cSystem.String\u003e",
+                                         "static":  false,
+                                         "constant":  null
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "Config.PlanningParameterItem",
+                      "isEnum":  false,
+                      "fields":  [
+                                     {
+                                         "name":  "TemplateId",
+                                         "type":  "System.SByte",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "Type",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "ValueType",
+                                         "type":  "EPlanningParameterValueType",
+                                         "static":  false,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "HideInUI",
+                                         "type":  "System.Boolean",
+                                         "static":  false,
+                                         "constant":  null
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "Config.PlanningParameter",
+                      "isEnum":  false,
+                      "fields":  [
+                                     {
+                                         "name":  "Instance",
+                                         "type":  "Config.PlanningParameter",
+                                         "static":  true,
+                                         "constant":  null
+                                     },
+                                     {
+                                         "name":  "RequiredFields",
+                                         "type":  "System.Collections.Generic.HashSet`1\u003cSystem.String\u003e",
+                                         "static":  false,
+                                         "constant":  null
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "EPlanningActionCharacterSelectRange",
+                      "isEnum":  true,
+                      "fields":  [
+                                     {
+                                         "name":  "None",
+                                         "type":  "EPlanningActionCharacterSelectRange",
+                                         "static":  true,
+                                         "constant":  -1
+                                     },
+                                     {
+                                         "name":  "SameGroup",
+                                         "type":  "EPlanningActionCharacterSelectRange",
+                                         "static":  true,
+                                         "constant":  0
+                                     },
+                                     {
+                                         "name":  "SameBlock",
+                                         "type":  "EPlanningActionCharacterSelectRange",
+                                         "static":  true,
+                                         "constant":  1
+                                     },
+                                     {
+                                         "name":  "SameArea",
+                                         "type":  "EPlanningActionCharacterSelectRange",
+                                         "static":  true,
+                                         "constant":  2
+                                     },
+                                     {
+                                         "name":  "SameState",
+                                         "type":  "EPlanningActionCharacterSelectRange",
+                                         "static":  true,
+                                         "constant":  3
+                                     },
+                                     {
+                                         "name":  "BlockRange",
+                                         "type":  "EPlanningActionCharacterSelectRange",
+                                         "static":  true,
+                                         "constant":  4
+                                     },
+                                     {
+                                         "name":  "SettlementRange",
+                                         "type":  "EPlanningActionCharacterSelectRange",
+                                         "static":  true,
+                                         "constant":  5
+                                     },
+                                     {
+                                         "name":  "Count",
+                                         "type":  "EPlanningActionCharacterSelectRange",
+                                         "static":  true,
+                                         "constant":  6
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "EPlanningGoalType",
+                      "isEnum":  true,
+                      "fields":  [
+                                     {
+                                         "name":  "OrganizationBigNeed",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  0
+                                     },
+                                     {
+                                         "name":  "AdventureBigNeed",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  1
+                                     },
+                                     {
+                                         "name":  "BuildingBigNeed",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  2
+                                     },
+                                     {
+                                         "name":  "ProfessionBigNeed",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  3
+                                     },
+                                     {
+                                         "name":  "SecretInformationNeed",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  4
+                                     },
+                                     {
+                                         "name":  "NormalNeed",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  5
+                                     },
+                                     {
+                                         "name":  "ProfessionNeed",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  6
+                                     },
+                                     {
+                                         "name":  "AchievementBigNeed",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  7
+                                     },
+                                     {
+                                         "name":  "StanceBigNeed",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  8
+                                     },
+                                     {
+                                         "name":  "RelationshipBigNeed",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  9
+                                     },
+                                     {
+                                         "name":  "SpecialBigNeed",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  10
+                                     },
+                                     {
+                                         "name":  "StabilityNeed",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  11
+                                     },
+                                     {
+                                         "name":  "BelongingNeed",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  12
+                                     },
+                                     {
+                                         "name":  "RespectNeed",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  13
+                                     },
+                                     {
+                                         "name":  "MoralityNeed",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  14
+                                     },
+                                     {
+                                         "name":  "Count",
+                                         "type":  "EPlanningGoalType",
+                                         "static":  true,
+                                         "constant":  15
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "EPlanningActionCharacterSelectCountType",
+                      "isEnum":  true,
+                      "fields":  [
+                                     {
+                                         "name":  "None",
+                                         "type":  "EPlanningActionCharacterSelectCountType",
+                                         "static":  true,
+                                         "constant":  -1
+                                     },
+                                     {
+                                         "name":  "RequiredSingle",
+                                         "type":  "EPlanningActionCharacterSelectCountType",
+                                         "static":  true,
+                                         "constant":  0
+                                     },
+                                     {
+                                         "name":  "RequiredMultiple",
+                                         "type":  "EPlanningActionCharacterSelectCountType",
+                                         "static":  true,
+                                         "constant":  1
+                                     },
+                                     {
+                                         "name":  "OptionalMultiple",
+                                         "type":  "EPlanningActionCharacterSelectCountType",
+                                         "static":  true,
+                                         "constant":  2
+                                     },
+                                     {
+                                         "name":  "Count",
+                                         "type":  "EPlanningActionCharacterSelectCountType",
+                                         "static":  true,
+                                         "constant":  3
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "EPlanningActionCharacterSelector",
+                      "isEnum":  true,
+                      "fields":  [
+                                     {
+                                         "name":  "None",
+                                         "type":  "EPlanningActionCharacterSelector",
+                                         "static":  true,
+                                         "constant":  -1
+                                     },
+                                     {
+                                         "name":  "RandomTarget",
+                                         "type":  "EPlanningActionCharacterSelector",
+                                         "static":  true,
+                                         "constant":  0
+                                     },
+                                     {
+                                         "name":  "MaxPriorityTarget",
+                                         "type":  "EPlanningActionCharacterSelector",
+                                         "static":  true,
+                                         "constant":  1
+                                     },
+                                     {
+                                         "name":  "RequestTarget",
+                                         "type":  "EPlanningActionCharacterSelector",
+                                         "static":  true,
+                                         "constant":  2
+                                     },
+                                     {
+                                         "name":  "StealTarget",
+                                         "type":  "EPlanningActionCharacterSelector",
+                                         "static":  true,
+                                         "constant":  3
+                                     },
+                                     {
+                                         "name":  "ScamTarget",
+                                         "type":  "EPlanningActionCharacterSelector",
+                                         "static":  true,
+                                         "constant":  4
+                                     },
+                                     {
+                                         "name":  "RobTarget",
+                                         "type":  "EPlanningActionCharacterSelector",
+                                         "static":  true,
+                                         "constant":  5
+                                     },
+                                     {
+                                         "name":  "CloseTarget",
+                                         "type":  "EPlanningActionCharacterSelector",
+                                         "static":  true,
+                                         "constant":  6
+                                     },
+                                     {
+                                         "name":  "Count",
+                                         "type":  "EPlanningActionCharacterSelector",
+                                         "static":  true,
+                                         "constant":  7
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "EPlanningGoalValidator",
+                      "isEnum":  true,
+                      "fields":  [
+                                     {
+                                         "name":  "CharacterOwnItem",
+                                         "type":  "EPlanningGoalValidator",
+                                         "static":  true,
+                                         "constant":  0
+                                     },
+                                     {
+                                         "name":  "TargetCharIsNotNearbyFree",
+                                         "type":  "EPlanningGoalValidator",
+                                         "static":  true,
+                                         "constant":  1
+                                     },
+                                     {
+                                         "name":  "Count",
+                                         "type":  "EPlanningGoalValidator",
+                                         "static":  true,
+                                         "constant":  2
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "EPlanningStatePassTargetType",
+                      "isEnum":  true,
+                      "fields":  [
+                                     {
+                                         "name":  "Invalid",
+                                         "type":  "EPlanningStatePassTargetType",
+                                         "static":  true,
+                                         "constant":  -1
+                                     },
+                                     {
+                                         "name":  "Pass",
+                                         "type":  "EPlanningStatePassTargetType",
+                                         "static":  true,
+                                         "constant":  0
+                                     },
+                                     {
+                                         "name":  "Exclude",
+                                         "type":  "EPlanningStatePassTargetType",
+                                         "static":  true,
+                                         "constant":  1
+                                     },
+                                     {
+                                         "name":  "Count",
+                                         "type":  "EPlanningStatePassTargetType",
+                                         "static":  true,
+                                         "constant":  2
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "EPlanningStateSensorType",
+                      "isEnum":  true,
+                      "fields":  [
+                                     {
+                                         "name":  "None",
+                                         "type":  "EPlanningStateSensorType",
+                                         "static":  true,
+                                         "constant":  -1
+                                     },
+                                     {
+                                         "name":  "TriggerStateSensor",
+                                         "type":  "EPlanningStateSensorType",
+                                         "static":  true,
+                                         "constant":  0
+                                     },
+                                     {
+                                         "name":  "CharacterStateSensor",
+                                         "type":  "EPlanningStateSensorType",
+                                         "static":  true,
+                                         "constant":  1
+                                     },
+                                     {
+                                         "name":  "CombatSkillStateSensor",
+                                         "type":  "EPlanningStateSensorType",
+                                         "static":  true,
+                                         "constant":  2
+                                     },
+                                     {
+                                         "name":  "LifeSkillStateSensor",
+                                         "type":  "EPlanningStateSensorType",
+                                         "static":  true,
+                                         "constant":  3
+                                     },
+                                     {
+                                         "name":  "MainAttributeStateSensor",
+                                         "type":  "EPlanningStateSensorType",
+                                         "static":  true,
+                                         "constant":  4
+                                     },
+                                     {
+                                         "name":  "ProfessionStateSensor",
+                                         "type":  "EPlanningStateSensorType",
+                                         "static":  true,
+                                         "constant":  5
+                                     },
+                                     {
+                                         "name":  "ResourceStateSensor",
+                                         "type":  "EPlanningStateSensorType",
+                                         "static":  true,
+                                         "constant":  6
+                                     },
+                                     {
+                                         "name":  "InventoryStateSensor",
+                                         "type":  "EPlanningStateSensorType",
+                                         "static":  true,
+                                         "constant":  7
+                                     },
+                                     {
+                                         "name":  "OrganizationStateSensor",
+                                         "type":  "EPlanningStateSensorType",
+                                         "static":  true,
+                                         "constant":  8
+                                     },
+                                     {
+                                         "name":  "TargetStateSensor",
+                                         "type":  "EPlanningStateSensorType",
+                                         "static":  true,
+                                         "constant":  9
+                                     },
+                                     {
+                                         "name":  "GoalArgumentStateSensor",
+                                         "type":  "EPlanningStateSensorType",
+                                         "static":  true,
+                                         "constant":  10
+                                     },
+                                     {
+                                         "name":  "RelationStateSensor",
+                                         "type":  "EPlanningStateSensorType",
+                                         "static":  true,
+                                         "constant":  11
+                                     },
+                                     {
+                                         "name":  "Count",
+                                         "type":  "EPlanningStateSensorType",
+                                         "static":  true,
+                                         "constant":  12
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "EPlanningParameterType",
+                      "isEnum":  true,
+                      "fields":  [
+                                     {
+                                         "name":  "Integer",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  0
+                                     },
+                                     {
+                                         "name":  "MainAttributeType",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  1
+                                     },
+                                     {
+                                         "name":  "InjuryType",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  2
+                                     },
+                                     {
+                                         "name":  "PoisonType",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  3
+                                     },
+                                     {
+                                         "name":  "WugType",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  4
+                                     },
+                                     {
+                                         "name":  "ResourceType",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  5
+                                     },
+                                     {
+                                         "name":  "ItemType",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  6
+                                     },
+                                     {
+                                         "name":  "CombatSkillType",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  7
+                                     },
+                                     {
+                                         "name":  "LifeSkillType",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  8
+                                     },
+                                     {
+                                         "name":  "RelationType",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  9
+                                     },
+                                     {
+                                         "name":  "ItemSubType",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  10
+                                     },
+                                     {
+                                         "name":  "ItemTemplate",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  11
+                                     },
+                                     {
+                                         "name":  "Item",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  12
+                                     },
+                                     {
+                                         "name":  "Character",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  13
+                                     },
+                                     {
+                                         "name":  "Organization",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  14
+                                     },
+                                     {
+                                         "name":  "MapBlock",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  15
+                                     },
+                                     {
+                                         "name":  "Adventure",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  16
+                                     },
+                                     {
+                                         "name":  "CombatSkill",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  17
+                                     },
+                                     {
+                                         "name":  "LifeSkill",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  18
+                                     },
+                                     {
+                                         "name":  "NeiliType",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  19
+                                     },
+                                     {
+                                         "name":  "PersonalityType",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  20
+                                     },
+                                     {
+                                         "name":  "Grave",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  21
+                                     },
+                                     {
+                                         "name":  "Count",
+                                         "type":  "EPlanningParameterType",
+                                         "static":  true,
+                                         "constant":  22
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  },
+                  {
+                      "type":  "EPlanningParameterValueType",
+                      "isEnum":  true,
+                      "fields":  [
+                                     {
+                                         "name":  "Int",
+                                         "type":  "EPlanningParameterValueType",
+                                         "static":  true,
+                                         "constant":  0
+                                     },
+                                     {
+                                         "name":  "Sbyte",
+                                         "type":  "EPlanningParameterValueType",
+                                         "static":  true,
+                                         "constant":  1
+                                     },
+                                     {
+                                         "name":  "Short",
+                                         "type":  "EPlanningParameterValueType",
+                                         "static":  true,
+                                         "constant":  2
+                                     },
+                                     {
+                                         "name":  "Ushort",
+                                         "type":  "EPlanningParameterValueType",
+                                         "static":  true,
+                                         "constant":  3
+                                     },
+                                     {
+                                         "name":  "Uint",
+                                         "type":  "EPlanningParameterValueType",
+                                         "static":  true,
+                                         "constant":  4
+                                     },
+                                     {
+                                         "name":  "Location",
+                                         "type":  "EPlanningParameterValueType",
+                                         "static":  true,
+                                         "constant":  5
+                                     },
+                                     {
+                                         "name":  "Count",
+                                         "type":  "EPlanningParameterValueType",
+                                         "static":  true,
+                                         "constant":  6
+                                     }
+                                 ],
+                      "properties":  [
+
+                                     ]
+                  }
+              ]
+}

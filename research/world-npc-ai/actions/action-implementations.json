@@ -1,0 +1,736 @@
+﻿{
+    "actions":  [
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionHelpCivilian",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000052",
+                        "source":  "reconstructed\\Actions\\IdentityActionHelpCivilian.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionHelpSectMembersBreak",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000053",
+                        "source":  "reconstructed\\Actions\\IdentityActionHelpSectMembersBreak.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionJudgeRandomDuel",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000054",
+                        "source":  "reconstructed\\Actions\\IdentityActionJudgeRandomDuel.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionHeal",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000051",
+                        "source":  "reconstructed\\Actions\\IdentityActionHeal.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionFarm",
+                        "category":  "Identity",
+                        "metadataToken":  "0x0200004e",
+                        "source":  "reconstructed\\Actions\\IdentityActionFarm.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionFavorBetweenSectMembers",
+                        "category":  "Identity",
+                        "metadataToken":  "0x0200004f",
+                        "source":  "reconstructed\\Actions\\IdentityActionFavorBetweenSectMembers.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionGetTianJieFuLu",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000050",
+                        "source":  "reconstructed\\Actions\\IdentityActionGetTianJieFuLu.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionKidnap",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000055",
+                        "source":  "reconstructed\\Actions\\IdentityActionKidnap.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionReduceSelfXiangshuInfection",
+                        "category":  "Identity",
+                        "metadataToken":  "0x0200005a",
+                        "source":  "reconstructed\\Actions\\IdentityActionReduceSelfXiangshuInfection.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionRemoveDarkAsh",
+                        "category":  "Identity",
+                        "metadataToken":  "0x0200005b",
+                        "source":  "reconstructed\\Actions\\IdentityActionRemoveDarkAsh.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionRiotControl",
+                        "category":  "Identity",
+                        "metadataToken":  "0x0200005c",
+                        "source":  "reconstructed\\Actions\\IdentityActionRiotControl.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionReduceMemberXiangshuInfection",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000059",
+                        "source":  "reconstructed\\Actions\\IdentityActionReduceMemberXiangshuInfection.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionLooping",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000056",
+                        "source":  "reconstructed\\Actions\\IdentityActionLooping.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionMakeWugKing",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000057",
+                        "source":  "reconstructed\\Actions\\IdentityActionMakeWugKing.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionReading",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000058",
+                        "source":  "reconstructed\\Actions\\IdentityActionReading.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.PlotHarmAction",
+                        "category":  "Plot",
+                        "metadataToken":  "0x02000043",
+                        "source":  "reconstructed\\Actions\\PlotHarmAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.PoisonAction",
+                        "category":  "Poison",
+                        "metadataToken":  "0x02000044",
+                        "source":  "reconstructed\\Actions\\PoisonAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionAddTreasuryResources",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000045",
+                        "source":  "reconstructed\\Actions\\IdentityActionAddTreasuryResources.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.AttackAction",
+                        "category":  "Attack",
+                        "metadataToken":  "0x02000042",
+                        "source":  "reconstructed\\Actions\\AttackAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandStealResourceAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x0200003f",
+                        "source":  "reconstructed\\Actions\\WealthDemandStealResourceAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandTakeTreasuryItemAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x02000040",
+                        "source":  "reconstructed\\Actions\\WealthDemandTakeTreasuryItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandTakeTreasuryResourceAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x02000041",
+                        "source":  "reconstructed\\Actions\\WealthDemandTakeTreasuryResourceAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionAwakening",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000046",
+                        "source":  "reconstructed\\Actions\\IdentityActionAwakening.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionCommonSingleTarget",
+                        "category":  "Identity",
+                        "metadataToken":  "0x0200004b",
+                        "source":  "reconstructed\\Actions\\IdentityActionCommonSingleTarget.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionDuoMeditation",
+                        "category":  "Identity",
+                        "metadataToken":  "0x0200004c",
+                        "source":  "reconstructed\\Actions\\IdentityActionDuoMeditation.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionEraseTraces",
+                        "category":  "Identity",
+                        "metadataToken":  "0x0200004d",
+                        "source":  "reconstructed\\Actions\\IdentityActionEraseTraces.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionCommonMultiTarget",
+                        "category":  "Identity",
+                        "metadataToken":  "0x0200004a",
+                        "source":  "reconstructed\\Actions\\IdentityActionCommonMultiTarget.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionBreakOutSectSkill",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000047",
+                        "source":  "reconstructed\\Actions\\IdentityActionBreakOutSectSkill.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionCivilianConflict",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000048",
+                        "source":  "reconstructed\\Actions\\IdentityActionCivilianConflict.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionCleanYard",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000049",
+                        "source":  "reconstructed\\Actions\\IdentityActionCleanYard.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionSeekSecret",
+                        "category":  "Identity",
+                        "metadataToken":  "0x0200005d",
+                        "source":  "reconstructed\\Actions\\IdentityActionSeekSecret.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.JoinSectAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x02000071",
+                        "source":  "reconstructed\\Actions\\JoinSectAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.MournAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x02000072",
+                        "source":  "reconstructed\\Actions\\MournAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.ProtectFriendOrFamilyAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x02000073",
+                        "source":  "reconstructed\\Actions\\ProtectFriendOrFamilyAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.HuntTaiwuAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x02000070",
+                        "source":  "reconstructed\\Actions\\HuntTaiwuAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.FindTreasureAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x0200006d",
+                        "source":  "reconstructed\\Actions\\FindTreasureAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.GuardTreasuryAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x0200006e",
+                        "source":  "reconstructed\\Actions\\GuardTreasuryAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.HuntFugitiveAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x0200006f",
+                        "source":  "reconstructed\\Actions\\HuntFugitiveAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.RescueFriendOrFamilyAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x02000074",
+                        "source":  "reconstructed\\Actions\\RescueFriendOrFamilyAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.TakeRevengeAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x02000079",
+                        "source":  "reconstructed\\Actions\\TakeRevengeAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.VillagerRoleArrangementAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x0200007a",
+                        "source":  "reconstructed\\Actions\\VillagerRoleArrangementAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.VisitFriendOrFamilyAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x0200007b",
+                        "source":  "reconstructed\\Actions\\VisitFriendOrFamilyAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SeekAsylumAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x02000078",
+                        "source":  "reconstructed\\Actions\\SeekAsylumAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SectStoryBaihuaToCureManic",
+                        "category":  "Special",
+                        "metadataToken":  "0x02000075",
+                        "source":  "reconstructed\\Actions\\SectStoryBaihuaToCureManic.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SectStoryEmeiToFightComradeAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x02000076",
+                        "source":  "reconstructed\\Actions\\SectStoryEmeiToFightComradeAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SectStoryShixiangToFightEnemyAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x02000077",
+                        "source":  "reconstructed\\Actions\\SectStoryShixiangToFightEnemyAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionTeachCivilians",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000062",
+                        "source":  "reconstructed\\Actions\\IdentityActionTeachCivilians.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionTeachSectMembers",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000063",
+                        "source":  "reconstructed\\Actions\\IdentityActionTeachSectMembers.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionTestSectMembers",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000064",
+                        "source":  "reconstructed\\Actions\\IdentityActionTestSectMembers.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionShixiangFightMember1",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000061",
+                        "source":  "reconstructed\\Actions\\IdentityActionShixiangFightMember1.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionSeekSecretJieqing",
+                        "category":  "Identity",
+                        "metadataToken":  "0x0200005e",
+                        "source":  "reconstructed\\Actions\\IdentityActionSeekSecretJieqing.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionSelfSectSkillsImprove",
+                        "category":  "Identity",
+                        "metadataToken":  "0x0200005f",
+                        "source":  "reconstructed\\Actions\\IdentityActionSelfSectSkillsImprove.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityActionSendInfectedToStoneRoom",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000060",
+                        "source":  "reconstructed\\Actions\\IdentityActionSendInfectedToStoneRoom.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.IdentityFightHereticsAction",
+                        "category":  "Identity",
+                        "metadataToken":  "0x02000065",
+                        "source":  "reconstructed\\Actions\\IdentityFightHereticsAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.EscapeFromPrisonAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x0200006a",
+                        "source":  "reconstructed\\Actions\\EscapeFromPrisonAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.EscortPrisonerAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x0200006b",
+                        "source":  "reconstructed\\Actions\\EscortPrisonerAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.FindSpecialMaterialAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x0200006c",
+                        "source":  "reconstructed\\Actions\\FindSpecialMaterialAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.DejaVuAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x02000069",
+                        "source":  "reconstructed\\Actions\\DejaVuAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.AdoptInfantAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x02000066",
+                        "source":  "reconstructed\\Actions\\AdoptInfantAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.AppointmentAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x02000067",
+                        "source":  "reconstructed\\Actions\\AppointmentAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.ContestForLegendaryBookAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x02000068",
+                        "source":  "reconstructed\\Actions\\ContestForLegendaryBookAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.RequestRecoverMainAttributeAction",
+                        "category":  "Request",
+                        "metadataToken":  "0x02000015",
+                        "source":  "reconstructed\\Actions\\RequestRecoverMainAttributeAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.RequestRestoreQiItemAction",
+                        "category":  "Request",
+                        "metadataToken":  "0x02000016",
+                        "source":  "reconstructed\\Actions\\RequestRestoreQiItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SocialStatusBarbAction",
+                        "category":  "SocialStatus",
+                        "metadataToken":  "0x02000017",
+                        "source":  "reconstructed\\Actions\\SocialStatusBarbAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.RequestKillWugItemAction",
+                        "category":  "Request",
+                        "metadataToken":  "0x02000014",
+                        "source":  "reconstructed\\Actions\\RequestKillWugItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.RequestIncreaseHappinessAction",
+                        "category":  "Request",
+                        "metadataToken":  "0x02000011",
+                        "source":  "reconstructed\\Actions\\RequestIncreaseHappinessAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.RequestIncreaseHealthItemAction",
+                        "category":  "Request",
+                        "metadataToken":  "0x02000012",
+                        "source":  "reconstructed\\Actions\\RequestIncreaseHealthItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.RequestIncreaseNeiliAction",
+                        "category":  "Request",
+                        "metadataToken":  "0x02000013",
+                        "source":  "reconstructed\\Actions\\RequestIncreaseNeiliAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SocialStatusBegAction",
+                        "category":  "SocialStatus",
+                        "metadataToken":  "0x02000018",
+                        "source":  "reconstructed\\Actions\\SocialStatusBegAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SocialStatusRepairAction",
+                        "category":  "SocialStatus",
+                        "metadataToken":  "0x0200001d",
+                        "source":  "reconstructed\\Actions\\SocialStatusRepairAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SocialStatusSellItemAction",
+                        "category":  "SocialStatus",
+                        "metadataToken":  "0x0200001e",
+                        "source":  "reconstructed\\Actions\\SocialStatusSellItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SocialStatusTeaWineAction",
+                        "category":  "SocialStatus",
+                        "metadataToken":  "0x0200001f",
+                        "source":  "reconstructed\\Actions\\SocialStatusTeaWineAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SocialStatusMerchantPraiseAction",
+                        "category":  "SocialStatus",
+                        "metadataToken":  "0x0200001c",
+                        "source":  "reconstructed\\Actions\\SocialStatusMerchantPraiseAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SocialStatusCultivateWillAction",
+                        "category":  "SocialStatus",
+                        "metadataToken":  "0x02000019",
+                        "source":  "reconstructed\\Actions\\SocialStatusCultivateWillAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SocialStatusExtendFavorAction",
+                        "category":  "SocialStatus",
+                        "metadataToken":  "0x0200001a",
+                        "source":  "reconstructed\\Actions\\SocialStatusExtendFavorAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SocialStatusHealAction",
+                        "category":  "SocialStatus",
+                        "metadataToken":  "0x0200001b",
+                        "source":  "reconstructed\\Actions\\SocialStatusHealAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.GainExpByReadingAction",
+                        "category":  "GainExp",
+                        "metadataToken":  "0x02000006",
+                        "source":  "reconstructed\\Actions\\GainExpByReadingAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.GainExpByStrollAction",
+                        "category":  "GainExp",
+                        "metadataToken":  "0x02000007",
+                        "source":  "reconstructed\\Actions\\GainExpByStrollAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.LifeSkillAwakeningAction",
+                        "category":  "LifeSkill",
+                        "metadataToken":  "0x02000008",
+                        "source":  "reconstructed\\Actions\\LifeSkillAwakeningAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.GainExpByPlayCombatAction",
+                        "category":  "GainExp",
+                        "metadataToken":  "0x02000005",
+                        "source":  "reconstructed\\Actions\\GainExpByPlayCombatAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.GainExpByBeatCombatAction",
+                        "category":  "GainExp",
+                        "metadataToken":  "0x02000002",
+                        "source":  "reconstructed\\Actions\\GainExpByBeatCombatAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.GainExpByCricketBattleAction",
+                        "category":  "GainExp",
+                        "metadataToken":  "0x02000003",
+                        "source":  "reconstructed\\Actions\\GainExpByCricketBattleAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.GainExpByLifeSkillBattleAction",
+                        "category":  "GainExp",
+                        "metadataToken":  "0x02000004",
+                        "source":  "reconstructed\\Actions\\GainExpByLifeSkillBattleAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.LifeSkillCraftingAction",
+                        "category":  "LifeSkill",
+                        "metadataToken":  "0x02000009",
+                        "source":  "reconstructed\\Actions\\LifeSkillCraftingAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.RandomGiveResourceAction",
+                        "category":  "Special",
+                        "metadataToken":  "0x0200000e",
+                        "source":  "reconstructed\\Actions\\RandomGiveResourceAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.RequestDetoxPoisonItemAction",
+                        "category":  "Request",
+                        "metadataToken":  "0x0200000f",
+                        "source":  "reconstructed\\Actions\\RequestDetoxPoisonItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.RequestHealInjuryItemAction",
+                        "category":  "Request",
+                        "metadataToken":  "0x02000010",
+                        "source":  "reconstructed\\Actions\\RequestHealInjuryItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.LifeSkillTeaWineAction",
+                        "category":  "LifeSkill",
+                        "metadataToken":  "0x0200000d",
+                        "source":  "reconstructed\\Actions\\LifeSkillTeaWineAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.LifeSkillCricketAction",
+                        "category":  "LifeSkill",
+                        "metadataToken":  "0x0200000a",
+                        "source":  "reconstructed\\Actions\\LifeSkillCricketAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.LifeSkillDivinationAction",
+                        "category":  "LifeSkill",
+                        "metadataToken":  "0x0200000b",
+                        "source":  "reconstructed\\Actions\\LifeSkillDivinationAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.LifeSkillEntertainmentAction",
+                        "category":  "LifeSkill",
+                        "metadataToken":  "0x0200000c",
+                        "source":  "reconstructed\\Actions\\LifeSkillEntertainmentAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SpendItemByGiveItemAction",
+                        "category":  "Spend",
+                        "metadataToken":  "0x02000020",
+                        "source":  "reconstructed\\Actions\\SpendItemByGiveItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandPurchaseItemAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x02000034",
+                        "source":  "reconstructed\\Actions\\WealthDemandPurchaseItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandRepairItemAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x02000035",
+                        "source":  "reconstructed\\Actions\\WealthDemandRepairItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandRequestItemAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x02000036",
+                        "source":  "reconstructed\\Actions\\WealthDemandRequestItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandMakeArtisanOrderAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x02000033",
+                        "source":  "reconstructed\\Actions\\WealthDemandMakeArtisanOrderAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.TeachCombatSkillAction",
+                        "category":  "Teach",
+                        "metadataToken":  "0x02000030",
+                        "source":  "reconstructed\\Actions\\TeachCombatSkillAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.TeachLifeSkillAction",
+                        "category":  "Teach",
+                        "metadataToken":  "0x02000031",
+                        "source":  "reconstructed\\Actions\\TeachLifeSkillAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandAddPoisonToItemAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x02000032",
+                        "source":  "reconstructed\\Actions\\WealthDemandAddPoisonToItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandRequestResourceAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x02000037",
+                        "source":  "reconstructed\\Actions\\WealthDemandRequestResourceAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandScamItemAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x0200003c",
+                        "source":  "reconstructed\\Actions\\WealthDemandScamItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandScamResourceAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x0200003d",
+                        "source":  "reconstructed\\Actions\\WealthDemandScamResourceAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandStealItemAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x0200003e",
+                        "source":  "reconstructed\\Actions\\WealthDemandStealItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandRobResourceAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x0200003b",
+                        "source":  "reconstructed\\Actions\\WealthDemandRobResourceAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandRobGraveItemAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x02000038",
+                        "source":  "reconstructed\\Actions\\WealthDemandRobGraveItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandRobGraveResourceAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x02000039",
+                        "source":  "reconstructed\\Actions\\WealthDemandRobGraveResourceAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.WealthDemandRobItemAction",
+                        "category":  "WealthDemand",
+                        "metadataToken":  "0x0200003a",
+                        "source":  "reconstructed\\Actions\\WealthDemandRobItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SpendResourceByPurchaseGiftAction",
+                        "category":  "Spend",
+                        "metadataToken":  "0x02000025",
+                        "source":  "reconstructed\\Actions\\SpendResourceByPurchaseGiftAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SpendResourceByStoreTreasuryResourceAction",
+                        "category":  "Spend",
+                        "metadataToken":  "0x02000026",
+                        "source":  "reconstructed\\Actions\\SpendResourceByStoreTreasuryResourceAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.StudyDemandBreakingAction",
+                        "category":  "StudyDemand",
+                        "metadataToken":  "0x02000027",
+                        "source":  "reconstructed\\Actions\\StudyDemandBreakingAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SpendResourceByGiveResourceAction",
+                        "category":  "Spend",
+                        "metadataToken":  "0x02000024",
+                        "source":  "reconstructed\\Actions\\SpendResourceByGiveResourceAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SpendItemBySellItemAction",
+                        "category":  "Spend",
+                        "metadataToken":  "0x02000021",
+                        "source":  "reconstructed\\Actions\\SpendItemBySellItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SpendItemByStoreTreasuryItemAction",
+                        "category":  "Spend",
+                        "metadataToken":  "0x02000022",
+                        "source":  "reconstructed\\Actions\\SpendItemByStoreTreasuryItemAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.SpendResourceByExchangeResourceAction",
+                        "category":  "Spend",
+                        "metadataToken":  "0x02000023",
+                        "source":  "reconstructed\\Actions\\SpendResourceByExchangeResourceAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.StudyDemandReadCombatSkillAction",
+                        "category":  "StudyDemand",
+                        "metadataToken":  "0x02000028",
+                        "source":  "reconstructed\\Actions\\StudyDemandReadCombatSkillAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.StudyDemandScamLifeSkillAction",
+                        "category":  "StudyDemand",
+                        "metadataToken":  "0x0200002d",
+                        "source":  "reconstructed\\Actions\\StudyDemandScamLifeSkillAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.StudyDemandStealCombatSkillAction",
+                        "category":  "StudyDemand",
+                        "metadataToken":  "0x0200002e",
+                        "source":  "reconstructed\\Actions\\StudyDemandStealCombatSkillAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.StudyDemandStealLifeSkillAction",
+                        "category":  "StudyDemand",
+                        "metadataToken":  "0x0200002f",
+                        "source":  "reconstructed\\Actions\\StudyDemandStealLifeSkillAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.StudyDemandScamCombatSkillAction",
+                        "category":  "StudyDemand",
+                        "metadataToken":  "0x0200002c",
+                        "source":  "reconstructed\\Actions\\StudyDemandScamCombatSkillAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.StudyDemandReadLifeSkillAction",
+                        "category":  "StudyDemand",
+                        "metadataToken":  "0x02000029",
+                        "source":  "reconstructed\\Actions\\StudyDemandReadLifeSkillAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.StudyDemandRequestCombatSkillAction",
+                        "category":  "StudyDemand",
+                        "metadataToken":  "0x0200002a",
+                        "source":  "reconstructed\\Actions\\StudyDemandRequestCombatSkillAction.cs"
+                    },
+                    {
+                        "type":  "GameData.ActionPlanning.ActionImpl.StudyDemandRequestLifeSkillAction",
+                        "category":  "StudyDemand",
+                        "metadataToken":  "0x0200002b",
+                        "source":  "reconstructed\\Actions\\StudyDemandRequestLifeSkillAction.cs"
+                    }
+                ]
+}
